@@ -1,0 +1,17 @@
+{
+  "name": "postifissi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PostiFissi – motore di ricerca dei concorsi pubblici, sito statico",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:pages": "BASE_PATH=/postifissi SITE_URL=https://dagf16.github.io/postifissi node src/build.mjs",
+    "build:root": "BASE_PATH= SITE_URL=https://dagf16.github.io/postifissi node src/build.mjs",
+    "og": "python3 scripts/og.py",
+    "preview": "npm run build:pages && mkdir -p .preview/postifissi && cp -R dist/. .preview/postifissi/ && npx -y serve@14 .preview"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
