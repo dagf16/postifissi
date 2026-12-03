@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+*.pem
+*.key
+.wrangler/
+.DS_Store
+research/raw/
+anteprime/
+.preview/
+postifissi-repo.tar.gz
