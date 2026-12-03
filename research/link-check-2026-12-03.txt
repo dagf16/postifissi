@@ -32,3 +32,47 @@
 200 https://concorsi.difesa.it/
 200 https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici
 200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2098eea527e84337b571b01a4cf98aad
+
+
+Nuovi link 2026-12-03:
+000 https://www.cissossola.it/
+200 https://asst-pavia.portaletrasparenza.net/it/trasparenza/bandi-di-concorso/bandi-e-avvisi-di-selezione-per-i-quali-e-possibile-presentare-domanda-di-partecipazione.html
+200 https://comune.santelpidioamare.fm.it/
+200 https://comune.vicoequense.na.it/
+200 https://concorsi.gdf.gov.it/
+200 https://concorsi.gdf.gov.it/Portale-Concorsi/DettaglioConcorso.aspx?c=azl0TjB1UUw5VTlGcVpMaGkrTzdZZz09
+200 https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/
+200 https://www.accademiabellearti.fr.it/
+200 https://www.asl.pe.it/
+200 https://www.asl.pe.it/DettaglioConcorso.jsp?id=1462
+200 https://www.asptrapani.it/
+200 https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici
+200 https://www.comune.bagno-a-ripoli.fi.it/
+200 https://www.comune.cagliari.it/
+200 https://www.comune.cordenons.pn.it/it/iscrizione-concorso-n3-posti-istruttore-tecnico-catc-159279
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=16cd1153c1ce4213af0d8eb3b0a41925
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1a3c43e8edf5420a89f789ff3d1cd5f4
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfd638304f248abab812884acdd7e7b
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfe3694d5e146e0b09732fbad3261c5
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3a0b37829d12402191838c1a4395c9fd
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5e2b041b0b344be09cab93dd37e0b606
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=682282dbb7e14300b062c3061ed254c9
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8790d2586555448a9c263c21c5138a5d
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9878f3d77aec4c2791109226bbd5cdb1
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9cda315cdefe478d925e4319067aada8
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b59fd71332844de7afc7c9417af20cbd
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b75daa58ec864407aee0e80fd66dae02
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c59fdb80dd284c54aeb5687b98cd7eff
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ceb622e4efa74624b3983f8d5bcf3f91
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ced7b0639a92415286845c444720c5f2
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d140b2ad0996450ab0ab833fdd3f069a
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ddce9860e789477ebd4de5e6fee2d4e0
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1f1dceb8d024c94a62ecc65d4ebb762
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f1314188550f423c9da613c5c4e7bcbe
+200 https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa939e96caf4407fb6db34d5c2c5c913
+200 https://www.ospedale.perugia.it/
+200 https://www.poliziadistato.it/
+200 https://www.poliziadistato.it/articolo/1896aface367c94a003837369
+200 https://www.poliziadistato.it/articolo/1896afacf2c0f450549257817
+403 https://asptrapani.selezionieconcorsi.it/
+403 https://www.regione.toscana.it/-/bandi-di-concorso-e-avvisi
