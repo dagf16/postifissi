@@ -587,5 +587,748 @@
     "fonte": "Arma dei Carabinieri e inPA",
     "pubblicato": "2026-12-02",
     "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "guardia-di-finanza-1640-allievi-finanzieri-2026",
+    "titolo": "1.640 allievi finanzieri nella Guardia di Finanza",
+    "profilo": "Allievo finanziere",
+    "ente": "Guardia di Finanza – Centro di Reclutamento",
+    "posti": 1640,
+    "regioni": [
+      "Nazionale"
+    ],
+    "sede": "Tutta Italia (scuole e reparti della Guardia di Finanza)",
+    "titoloStudio": "Diploma",
+    "settore": "Forze dell'ordine",
+    "contratto": "Arruolamento nel Corpo (carriera militare, ruolo appuntati e finanzieri)",
+    "scadenza": "2027-01-02T12:00:00+01:00",
+    "scadenzaTesto": "2 gennaio 2027, ore 12:00",
+    "riassunto": "Il più grande concorso del mese: 1.640 posti per diventare finanziere. Servono il diploma di scuola superiore e un'età tra 18 e 24 anni. Molti posti sono riservati ai volontari delle Forze Armate.",
+    "requisiti": [
+      "Cittadinanza italiana e diritti civili e politici.",
+      "Età: almeno 18 anni e non oltre 24 (25 per chi concorre ai posti riservati ai volontari in ferma prefissata); il limite può salire per chi ha già fatto servizio militare volontario.",
+      "Diploma di scuola secondaria di secondo grado che permette l'iscrizione all'università (va bene anche se lo prendi nell'anno scolastico 2026/2027). Per i volontari delle Forze Armate riservatari basta la licenza media.",
+      "Nessuna condanna per delitti non colposi e idoneità fisica e attitudinale al servizio."
+    ],
+    "prove": [
+      "Prova scritta di preselezione dal 21 gennaio 2027: 90 domande a risposta multipla (35 di logica e matematica, 25 di italiano, 30 di storia, educazione civica e geografia).",
+      "Prove di efficienza fisica.",
+      "Visita medica e accertamenti attitudinali.",
+      "Valutazione dei titoli e graduatoria finale."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online sul portale dei concorsi della Guardia di Finanza (concorsi.gdf.gov.it), entro le 12:00 di sabato 2 gennaio 2027.",
+      "Accesso con SPID o CIE."
+    ],
+    "linkBando": "https://concorsi.gdf.gov.it/Portale-Concorsi/DettaglioConcorso.aspx?c=azl0TjB1UUw5VTlGcVpMaGkrTzdZZz09",
+    "linkEnte": "https://concorsi.gdf.gov.it/",
+    "fonte": "Guardia di Finanza e inPA",
+    "pubblicato": "2026-12-03",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9878f3d77aec4c2791109226bbd5cdb1",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "polizia-di-stato-270-vice-ispettori-economia-2026",
+    "titolo": "270 vice ispettori di Polizia con laurea in economia",
+    "profilo": "Allievo vice ispettore (discipline economiche e aziendali)",
+    "ente": "Polizia di Stato – Ministero dell'Interno",
+    "posti": 270,
+    "regioni": [
+      "Nazionale"
+    ],
+    "sede": "Tutta Italia (106 province di assegnazione)",
+    "titoloStudio": "Laurea",
+    "settore": "Forze dell'ordine",
+    "contratto": "Ruolo degli ispettori della Polizia di Stato",
+    "scadenza": "2026-12-17T23:59:00+01:00",
+    "scadenzaTesto": "17 dicembre 2026, ore 23:59",
+    "riassunto": "Per laureati in economia, statistica e scienze dell'amministrazione: 270 posti da vice ispettore, con corso di formazione. Età massima 28 anni.",
+    "requisiti": [
+      "Cittadinanza italiana, diritti civili e politici, buona condotta.",
+      "Età: non aver compiuto 28 anni (limite più alto per chi ha prestato servizio militare, fino a 3 anni).",
+      "Laurea triennale in L-16, L-18, L-33 o L-41, oppure laurea magistrale in LM-16, LM-56, LM-63, LM-77, LM-82, LM-83 (o titolo equipollente).",
+      "Idoneità fisica, psichica e attitudinale."
+    ],
+    "prove": [
+      "Prova preselettiva a quiz, solo se le domande sono molto numerose (oltre 50 volte i posti e non meno di 3.000).",
+      "Verifica dell'efficienza fisica (compresa una corsa di 1.000 metri) e accertamenti psico-fisici e attitudinali.",
+      "Prova orale.",
+      "Valutazione dei titoli per chi supera le prove."
+    ],
+    "comeCandidarsi": [
+      "Domanda online su concorsionline.poliziadistato.it (icona «Concorso pubblico»), dal 18 novembre al 17 dicembre 2026 alle 23:59.",
+      "Accesso con SPID o CIE."
+    ],
+    "linkBando": "https://www.poliziadistato.it/articolo/1896aface367c94a003837369",
+    "linkEnte": "https://www.poliziadistato.it/",
+    "fonte": "Polizia di Stato e inPA",
+    "pubblicato": "2026-11-17",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ddce9860e789477ebd4de5e6fee2d4e0",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "polizia-di-stato-230-vice-ispettori-lingue-2026",
+    "titolo": "230 vice ispettori di Polizia con competenze in lingue straniere",
+    "profilo": "Allievo vice ispettore (competenze linguistiche)",
+    "ente": "Polizia di Stato – Ministero dell'Interno",
+    "posti": 230,
+    "regioni": [
+      "Nazionale"
+    ],
+    "sede": "Tutta Italia (106 province di assegnazione)",
+    "titoloStudio": "Laurea",
+    "settore": "Forze dell'ordine",
+    "contratto": "Ruolo degli ispettori della Polizia di Stato",
+    "scadenza": "2026-12-17T23:59:00+01:00",
+    "scadenzaTesto": "17 dicembre 2026, ore 23:59",
+    "riassunto": "Per laureati in lingue o relazioni internazionali che conoscono una delle lingue indicate dal bando (albanese, arabo, cinese, russo, turco e altre). 230 posti da vice ispettore, età massima 28 anni.",
+    "requisiti": [
+      "Cittadinanza italiana, diritti civili e politici, buona condotta.",
+      "Età: non aver compiuto 28 anni (limite più alto per chi ha prestato servizio militare, fino a 3 anni).",
+      "Laurea triennale in L-11, L-12 o L-36, oppure laurea magistrale in LM-36, LM-37, LM-38, LM-39, LM-52 o LM-94 (o titolo equipollente).",
+      "Conoscenza avanzata di una delle lingue straniere elencate nel bando: albanese, arabo del Maghreb, arabo del Mashreq, bengalese, berbero, cinese mandarino, dari, farsi, hindi, urdu, russo, serbo-croato, turco.",
+      "Idoneità fisica, psichica e attitudinale."
+    ],
+    "prove": [
+      "Eventuale prova preselettiva, se le domande sono molto numerose.",
+      "Verifica dell'efficienza fisica e accertamenti psico-fisici e attitudinali.",
+      "Prova orale.",
+      "Valutazione dei titoli per chi supera le prove."
+    ],
+    "comeCandidarsi": [
+      "Domanda online su concorsionline.poliziadistato.it (icona «Concorso pubblico»), dal 18 novembre al 17 dicembre 2026 alle 23:59.",
+      "Accesso con SPID o CIE e scelta della lingua per cui concorri."
+    ],
+    "linkBando": "https://www.poliziadistato.it/articolo/1896afacf2c0f450549257817",
+    "linkEnte": "https://www.poliziadistato.it/",
+    "fonte": "Polizia di Stato e inPA",
+    "pubblicato": "2026-11-17",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f1314188550f423c9da613c5c4e7bcbe",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "carabinieri-18-orchestrali-banda-musicale-2026",
+    "titolo": "18 musicisti per la Banda musicale dell'Arma dei Carabinieri",
+    "profilo": "Orchestrale della Banda musicale (marescialli)",
+    "ente": "Arma dei Carabinieri – Centro Nazionale Selezione e Reclutamento",
+    "posti": 18,
+    "regioni": [
+      "Lazio"
+    ],
+    "sede": "Roma (Banda musicale dell'Arma dei Carabinieri)",
+    "titoloStudio": "Diploma",
+    "settore": "Forze dell'ordine",
+    "contratto": "Arruolamento come maresciallo (ruolo orchestrali)",
+    "scadenza": "2026-12-18T23:59:00+01:00",
+    "scadenzaTesto": "18 dicembre 2026, ore 23:59",
+    "riassunto": "Un concorso per chi suona: 18 posti per strumentisti diplomati al conservatorio, da Maresciallo Maggiore a Maresciallo Ordinario, uno per ogni strumento indicato nel bando.",
+    "requisiti": [
+      "Età: almeno 18 anni e non oltre 40 (limite alzato di 5 anni per i militari).",
+      "Diploma di scuola superiore di secondo grado (quinquennale o equivalente).",
+      "Diploma o laurea di conservatorio (o istituto equiparato) nello strumento per cui concorri o in uno strumento affine indicato nel bando.",
+      "Cittadinanza italiana e requisiti di idoneità fisica e di condotta previsti per i militari."
+    ],
+    "prove": [
+      "Prove pratiche di esecuzione con lo strumento.",
+      "Prova teorica.",
+      "Valutazione dei titoli di merito (diplomi di conservatorio, insegnamento, esperienze professionali).",
+      "Accertamenti psico-fisici."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale dei concorsi dei Carabinieri, entro il 18 dicembre 2026.",
+      "Serve una PEC personale per ricevere le comunicazioni."
+    ],
+    "linkEnte": "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici",
+    "fonte": "inPA e Arma dei Carabinieri",
+    "pubblicato": "2026-11-18",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d140b2ad0996450ab0ab833fdd3f069a",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d140b2ad0996450ab0ab833fdd3f069a",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "accademia-belle-arti-frosinone-1-operatore-2026",
+    "titolo": "1 operatore all'Accademia di Belle Arti di Frosinone",
+    "profilo": "Operatore – Area I (Istruzione e Ricerca)",
+    "ente": "Accademia di Belle Arti di Frosinone",
+    "posti": 1,
+    "regioni": [
+      "Lazio"
+    ],
+    "sede": "Frosinone",
+    "titoloStudio": "Licenza media",
+    "settore": "Scuola e Università",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-20T23:59:00+01:00",
+    "scadenzaTesto": "20 dicembre 2026, ore 23:59",
+    "riassunto": "Un posto fisso a tempo pieno come operatore in un'Accademia statale. Basta una qualifica triennale (o un diploma superiore).",
+    "requisiti": [
+      "Almeno 18 anni, cittadinanza italiana o di un Paese UE, diritti civili e politici, idoneità fisica.",
+      "Titolo minimo: diploma di qualifica triennale di istituto professionale (o certificato di competenze dopo la classe terza); va bene anche un diploma di scuola superiore.",
+      "Il titolo di studio estero deve essere riconosciuto in Italia."
+    ],
+    "prove": [
+      "Una prova scritta (questionario con quesiti anche situazionali).",
+      "Una prova orale (colloquio).",
+      "Valutazione dei titoli, fino a 10 punti su 100 totali."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://www.accademiabellearti.fr.it/",
+    "fonte": "inPA e Accademia di Belle Arti di Frosinone",
+    "pubblicato": "2026-11-20",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b59fd71332844de7afc7c9417af20cbd",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b59fd71332844de7afc7c9417af20cbd",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "accademia-belle-arti-frosinone-1-assistente-2026",
+    "titolo": "1 assistente all'Accademia di Belle Arti di Frosinone",
+    "profilo": "Assistente – Area II (Istruzione e Ricerca)",
+    "ente": "Accademia di Belle Arti di Frosinone",
+    "posti": 1,
+    "regioni": [
+      "Lazio"
+    ],
+    "sede": "Frosinone",
+    "titoloStudio": "Diploma",
+    "settore": "Scuola e Università",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-20T23:59:00+01:00",
+    "scadenzaTesto": "20 dicembre 2026, ore 23:59",
+    "riassunto": "Un posto fisso come assistente amministrativo-tecnico in un'Accademia statale, con il diploma di scuola superiore.",
+    "requisiti": [
+      "Almeno 18 anni, cittadinanza italiana o di un Paese UE, diritti civili e politici.",
+      "Diploma di istruzione secondaria di secondo grado.",
+      "Nessuna condanna che impedisca l'assunzione nella pubblica amministrazione."
+    ],
+    "prove": [
+      "Una prova scritta (può svolgersi in presenza o a distanza).",
+      "Una prova orale (colloquio).",
+      "Valutazione dei titoli, fino a 10 punti su 100 totali."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://www.accademiabellearti.fr.it/",
+    "fonte": "inPA e Accademia di Belle Arti di Frosinone",
+    "pubblicato": "2026-11-20",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5e2b041b0b344be09cab93dd37e0b606",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5e2b041b0b344be09cab93dd37e0b606",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "asp-trapani-45-dirigenti-medici-emergenza-urgenza-2026",
+    "titolo": "45 medici di emergenza-urgenza all'ASP di Trapani",
+    "profilo": "Dirigente medico – Medicina d'emergenza-urgenza",
+    "ente": "Azienda Sanitaria Provinciale di Trapani",
+    "posti": 45,
+    "regioni": [
+      "Sicilia"
+    ],
+    "sede": "Provincia di Trapani",
+    "titoloStudio": "Laurea",
+    "settore": "Sanità",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-19T23:59:00+01:00",
+    "scadenzaTesto": "19 dicembre 2026, ore 23:59",
+    "riassunto": "45 posti fissi per medici del pronto soccorso e dell'emergenza in Sicilia occidentale: uno dei concorsi sanitari più grandi del Sud in questo periodo.",
+    "requisiti": [
+      "Laurea in Medicina e chirurgia.",
+      "Specializzazione in Medicina d'emergenza-urgenza o disciplina equipollente/affine (con le eccezioni previste dal bando per chi ha già servizio nel SSN).",
+      "Iscrizione all'Albo dei Medici-chirurghi (chi è iscritto in un Paese UE deve iscriversi in Italia prima di essere assunto).",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta (30 punti).",
+      "Prova pratica (30 punti).",
+      "Prova orale (20 punti), con elementi di informatica e lingua inglese.",
+      "Più i punti dei titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online sulla piattaforma dell'ASP (asptrapani.selezionieconcorsi.it) dal 20 novembre al 19 dicembre 2026.",
+      "L'avviso è anche sul portale inPA."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=682282dbb7e14300b062c3061ed254c9",
+    "linkEnte": "https://www.asptrapani.it/",
+    "fonte": "inPA e ASP di Trapani",
+    "pubblicato": "2026-11-19",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=682282dbb7e14300b062c3061ed254c9",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "azienda-ospedaliera-perugia-18-tecnici-radiologia-2026",
+    "titolo": "18 tecnici di radiologia medica all'Azienda Ospedaliera di Perugia",
+    "profilo": "Tecnico sanitario di radiologia medica",
+    "ente": "Azienda Ospedaliera di Perugia (concorso unificato)",
+    "posti": 18,
+    "regioni": [
+      "Umbria"
+    ],
+    "sede": "Perugia e aziende sanitarie umbre aderenti",
+    "titoloStudio": "Laurea",
+    "settore": "Sanità",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-17T23:59:00+01:00",
+    "scadenzaTesto": "17 dicembre 2026, ore 23:59",
+    "riassunto": "18 posti fissi per tecnici di radiologia in Umbria. Serve la laurea triennale in Tecniche di radiologia medica e l'iscrizione all'albo.",
+    "requisiti": [
+      "Laurea in Tecniche di radiologia medica (classe L/SNT3) o titolo equipollente.",
+      "Iscrizione al relativo albo professionale.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta (elaborato o quesiti a risposta sintetica o multipla).",
+      "Prova pratica sugli stessi argomenti.",
+      "Prova orale.",
+      "Più i punti dei titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA, entro il 17 dicembre 2026.",
+      "È richiesto un contributo spese di 10 euro."
+    ],
+    "linkEnte": "https://www.ospedale.perugia.it/",
+    "fonte": "inPA e Azienda Ospedaliera di Perugia",
+    "pubblicato": "2026-11-18",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9cda315cdefe478d925e4319067aada8",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9cda315cdefe478d925e4319067aada8",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-cagliari-8-guardie-particolari-giurate-2026",
+    "titolo": "8 guardie particolari giurate armate al Comune di Cagliari",
+    "profilo": "Guardia particolare giurata armata – Area degli Operatori esperti",
+    "ente": "Comune di Cagliari",
+    "posti": 8,
+    "regioni": [
+      "Sardegna"
+    ],
+    "sede": "Cagliari",
+    "titoloStudio": "Licenza media",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-18T12:00:00+01:00",
+    "scadenzaTesto": "18 dicembre 2026, ore 12:00",
+    "riassunto": "8 posti fissi al Comune di Cagliari per chi vuole fare la guardia giurata armata. Basta l'obbligo scolastico più una qualifica professionale; 3 posti sono riservati ai volontari delle Forze Armate.",
+    "requisiti": [
+      "Assolvimento dell'obbligo scolastico (licenza media).",
+      "Attestato di qualifica professionale attinente al profilo, o titolo equipollente.",
+      "Disponibilità a ottenere la licenza di porto d'armi per servizio e i requisiti di guardia particolare giurata.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Una prova scritta.",
+      "Una prova orale.",
+      "Le prove verificano conoscenze tecniche, capacità organizzative e attitudine al ruolo."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://www.comune.cagliari.it/",
+    "fonte": "inPA e Comune di Cagliari",
+    "pubblicato": "2026-11-19",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1a3c43e8edf5420a89f789ff3d1cd5f4",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1a3c43e8edf5420a89f789ff3d1cd5f4",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "asl-pescara-12-dirigenti-medici-118-abruzzo-2026",
+    "titolo": "12 medici per il Servizio 118 nelle ASL abruzzesi",
+    "profilo": "Dirigente medico – Emergenza sanitaria territoriale 118",
+    "ente": "ASL Pescara (capofila) per le ASL di Pescara, Lanciano-Vasto-Chieti, Teramo e Avezzano-Sulmona-L'Aquila",
+    "posti": 12,
+    "regioni": [
+      "Abruzzo"
+    ],
+    "sede": "Abruzzo (Pescara, Chieti, Teramo, L'Aquila)",
+    "titoloStudio": "Laurea",
+    "settore": "Sanità",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-07T23:59:00+01:00",
+    "scadenzaTesto": "7 dicembre 2026, ore 23:59",
+    "riassunto": "Concorso unico delle quattro ASL abruzzesi per 12 medici del 118. Scade tra pochi giorni.",
+    "requisiti": [
+      "Laurea in Medicina e chirurgia.",
+      "Specializzazione in medicina d'emergenza-urgenza, anestesia e rianimazione o discipline equipollenti/affini (con le eccezioni previste dal bando).",
+      "Iscrizione all'Albo dei Medici-chirurghi.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta (30 punti).",
+      "Prova pratica (30 punti).",
+      "Prova orale (20 punti)."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sulla piattaforma aslpescara.concorsismart.it, entro il 7 dicembre 2026."
+    ],
+    "linkBando": "https://www.asl.pe.it/DettaglioConcorso.jsp?id=1462",
+    "linkEnte": "https://www.asl.pe.it/",
+    "fonte": "inPA e ASL Pescara",
+    "pubblicato": "2026-11-05",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1f1dceb8d024c94a62ecc65d4ebb762",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "asst-pavia-16-infermieri-2026",
+    "titolo": "16 infermieri all'ASST di Pavia",
+    "profilo": "Infermiere – Area dei professionisti della salute",
+    "ente": "Azienda Socio Sanitaria Territoriale (ASST) di Pavia",
+    "posti": 16,
+    "regioni": [
+      "Lombardia"
+    ],
+    "sede": "Presidi ospedalieri dell'ASST di Pavia",
+    "titoloStudio": "Laurea",
+    "settore": "Sanità",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-07T23:59:00+01:00",
+    "scadenzaTesto": "7 dicembre 2026, ore 23:59",
+    "riassunto": "16 posti fissi per infermieri negli ospedali dell'ASST di Pavia. Scade tra pochi giorni.",
+    "requisiti": [
+      "Laurea in Infermieristica (o diploma universitario di infermiere o titolo equipollente).",
+      "Iscrizione all'albo degli infermieri.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta (anche con quesiti a risposta sintetica o multipla).",
+      "Prova orale sulle materie della scritta.",
+      "Più i punti dei titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkBando": "https://asst-pavia.portaletrasparenza.net/it/trasparenza/bandi-di-concorso/bandi-e-avvisi-di-selezione-per-i-quali-e-possibile-presentare-domanda-di-partecipazione.html",
+    "fonte": "inPA e ASST di Pavia",
+    "pubblicato": "2026-11-06",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8790d2586555448a9c263c21c5138a5d",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "ciss-ossola-5-educatori-professionali-2026",
+    "titolo": "5 educatori professionali al Consorzio CISS Ossola",
+    "profilo": "Educatore professionale (area minori e area disabilità)",
+    "ente": "Consorzio Intercomunale dei Servizi Sociali (CISS) Ossola",
+    "posti": 5,
+    "regioni": [
+      "Piemonte"
+    ],
+    "sede": "Verbano-Cusio-Ossola",
+    "titoloStudio": "Laurea",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-06T23:59:00+01:00",
+    "scadenzaTesto": "6 dicembre 2026, ore 23:59",
+    "riassunto": "5 educatori per i servizi sociali dell'Ossola, dedicati a minori e persone con disabilità. Concorso per soli esami.",
+    "requisiti": [
+      "Laurea triennale in Educazione professionale (classe SNT/2) o diploma universitario di educatore professionale equipollente.",
+      "Oppure laurea in Scienze dell'educazione e della formazione (L-19) con i requisiti aggiuntivi indicati nel bando.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Una prova scritta.",
+      "Una prova orale sulle materie del programma d'esame."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "fonte": "inPA e CISS Ossola",
+    "pubblicato": "2026-11-10",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ced7b0639a92415286845c444720c5f2",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ced7b0639a92415286845c444720c5f2",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "consorzio-chierese-2-assistenti-sociali-2026",
+    "titolo": "2 assistenti sociali al Consorzio dei servizi socio-assistenziali del Chierese",
+    "profilo": "Funzionario assistente sociale",
+    "ente": "Consorzio dei Servizi Socio Assistenziali del Chierese",
+    "posti": 2,
+    "regioni": [
+      "Piemonte"
+    ],
+    "sede": "Chieri (Torino)",
+    "titoloStudio": "Laurea",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-20T23:59:00+01:00",
+    "scadenzaTesto": "20 dicembre 2026, ore 23:59",
+    "riassunto": "2 posti fissi da assistente sociale nel Chierese, per soli esami. La prova scritta è già fissata a gennaio 2027.",
+    "requisiti": [
+      "Laurea triennale in Servizio sociale (L-39) o laurea magistrale LM-87, oppure i titoli equipollenti elencati nel bando.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta: giovedì 7 gennaio 2027 alle 9:00, presso la Biblioteca Comunale (Sala Conferenze), secondo il bando.",
+      "Prova orale (colloquio) sulle materie del programma.",
+      "Servono almeno 21 punti su 30 in ciascuna prova."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "fonte": "inPA e Consorzio del Chierese",
+    "pubblicato": "2026-11-30",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c59fdb80dd284c54aeb5687b98cd7eff",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c59fdb80dd284c54aeb5687b98cd7eff",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-vico-equense-2-istruttori-tecnici-geometra-2026",
+    "titolo": "2 geometri (istruttori tecnici) al Comune di Vico Equense",
+    "profilo": "Istruttore tecnico – geometra",
+    "ente": "Comune di Vico Equense",
+    "posti": 2,
+    "regioni": [
+      "Campania"
+    ],
+    "sede": "Vico Equense (Napoli)",
+    "titoloStudio": "Diploma",
+    "settore": "Enti locali",
+    "contratto": "Tempo indeterminato, part-time al 50%",
+    "scadenza": "2026-12-25T23:59:00+01:00",
+    "scadenzaTesto": "25 dicembre 2026, ore 23:59",
+    "riassunto": "2 posti a tempo indeterminato e part-time (50%) per geometri in costiera sorrentina. Si valutano titoli ed esami.",
+    "requisiti": [
+      "Diploma tecnico in Costruzioni, ambiente e territorio o Geometra.",
+      "Oppure un altro diploma di scuola superiore insieme a una delle lauree elencate nel bando.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Eventuale preselezione con quiz a risposta multipla (anche logica e cultura generale).",
+      "Prova scritta a contenuto teorico-pratico (serve almeno 21/30).",
+      "Prova orale.",
+      "Valutazione dei titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://comune.vicoequense.na.it/",
+    "fonte": "inPA e Comune di Vico Equense",
+    "pubblicato": "2026-11-25",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=16cd1153c1ce4213af0d8eb3b0a41925",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=16cd1153c1ce4213af0d8eb3b0a41925",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-vico-equense-2-istruttori-amministrativi-contabili-2026",
+    "titolo": "2 istruttori amministrativo-contabili al Comune di Vico Equense",
+    "profilo": "Istruttore amministrativo contabile",
+    "ente": "Comune di Vico Equense",
+    "posti": 2,
+    "regioni": [
+      "Campania"
+    ],
+    "sede": "Vico Equense (Napoli)",
+    "titoloStudio": "Diploma",
+    "settore": "Amministrativo",
+    "contratto": "Tempo indeterminato, part-time al 50%",
+    "scadenza": "2026-12-19T23:59:00+01:00",
+    "scadenzaTesto": "19 dicembre 2026, ore 23:59",
+    "riassunto": "2 posti a tempo indeterminato e part-time (50%) negli uffici del Comune. Basta il diploma di scuola superiore.",
+    "requisiti": [
+      "Diploma di scuola secondaria di secondo grado.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Eventuale preselezione a risposta multipla sulle materie d'esame (non conta per la graduatoria).",
+      "Prova scritta teorico-pratica.",
+      "Prova orale (colloquio interdisciplinare).",
+      "Valutazione dei titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://comune.vicoequense.na.it/",
+    "fonte": "inPA e Comune di Vico Equense",
+    "pubblicato": "2026-11-19",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa939e96caf4407fb6db34d5c2c5c913",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fa939e96caf4407fb6db34d5c2c5c913",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-catanzaro-2-istruttori-amministrativo-contabili-2026",
+    "titolo": "2 istruttori amministrativo-contabili al Comune di Catanzaro",
+    "profilo": "Istruttore amministrativo-contabile",
+    "ente": "Comune di Catanzaro",
+    "posti": 2,
+    "regioni": [
+      "Calabria"
+    ],
+    "sede": "Catanzaro",
+    "titoloStudio": "Diploma",
+    "settore": "Amministrativo",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-15T23:59:00+01:00",
+    "scadenzaTesto": "15 dicembre 2026, ore 23:59",
+    "riassunto": "2 posti fissi al Comune capoluogo calabrese, per soli esami e con il diploma di scuola superiore.",
+    "requisiti": [
+      "Diploma di maturità di scuola secondaria di secondo grado (ad esempio classico, linguistico, scientifico, scienze umane, amministrazione finanza e marketing o equipollente).",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta: 33 quesiti a risposta multipla (serve almeno 21/30).",
+      "Prova orale, che valuta anche le competenze tecniche e comportamentali."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://old.comune.catanzaro.it/amm-trasparente/bandi-di-concorso/concorsi-attivi/",
+    "fonte": "inPA e Comune di Catanzaro",
+    "pubblicato": "2026-11-15",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b75daa58ec864407aee0e80fd66dae02",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b75daa58ec864407aee0e80fd66dae02",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "regione-toscana-2-istruttori-amministrativi-2026",
+    "titolo": "2 istruttori amministrativi alla Regione Toscana",
+    "profilo": "Istruttore amministrativo",
+    "ente": "Regione Toscana",
+    "posti": 2,
+    "regioni": [
+      "Toscana"
+    ],
+    "sede": "Regione Toscana",
+    "titoloStudio": "Diploma",
+    "settore": "Amministrativo",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-17T12:00:00+01:00",
+    "scadenzaTesto": "17 dicembre 2026, ore 12:00",
+    "riassunto": "2 posti fissi alla Regione Toscana, per soli esami, con il diploma di scuola superiore.",
+    "requisiti": [
+      "Diploma di maturità (scuola secondaria superiore).",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Eventuale prova preselettiva.",
+      "Prova scritta con questionario a risposta multipla.",
+      "Prova orale."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "fonte": "inPA e Regione Toscana",
+    "pubblicato": "2026-11-18",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfd638304f248abab812884acdd7e7b",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfd638304f248abab812884acdd7e7b",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-bagno-a-ripoli-2-operatori-tecnici-esperti-2026",
+    "titolo": "2 operatori tecnici esperti al Comune di Bagno a Ripoli",
+    "profilo": "Operatore tecnico esperto – Area degli Operatori esperti",
+    "ente": "Comune di Bagno a Ripoli",
+    "posti": 2,
+    "regioni": [
+      "Toscana"
+    ],
+    "sede": "Bagno a Ripoli (Firenze)",
+    "titoloStudio": "Licenza media",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-16T14:00:00+01:00",
+    "scadenzaTesto": "16 dicembre 2026, ore 14:00",
+    "riassunto": "2 posti fissi come operaio specializzato per manutenzione di immobili, strade e verde pubblico. Serve una qualifica professionale triennale.",
+    "requisiti": [
+      "Obbligo scolastico assolto e diploma o attestato di qualifica professionale triennale di istituto professionale attinente al profilo (va bene anche un diploma di maturità professionale o tecnico attinente).",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova teorico-pratica (attrezzi, materiali, sicurezza sul lavoro; serve almeno 21/30).",
+      "Prova orale.",
+      "Valutazione dei titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://www.comune.bagno-a-ripoli.fi.it/",
+    "fonte": "inPA e Comune di Bagno a Ripoli",
+    "pubblicato": "2026-11-16",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3a0b37829d12402191838c1a4395c9fd",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3a0b37829d12402191838c1a4395c9fd",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-sant-elpidio-a-mare-2-agenti-polizia-locale-2026",
+    "titolo": "2 agenti di polizia locale al Comune di Sant'Elpidio a Mare",
+    "profilo": "Agente di polizia locale",
+    "ente": "Comune di Sant'Elpidio a Mare",
+    "posti": 2,
+    "regioni": [
+      "Marche"
+    ],
+    "sede": "Sant'Elpidio a Mare (Fermo)",
+    "titoloStudio": "Diploma",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-15T23:59:00+01:00",
+    "scadenzaTesto": "15 dicembre 2026, ore 23:59",
+    "riassunto": "2 vigili urbani a tempo indeterminato nelle Marche, per soli esami.",
+    "requisiti": [
+      "Diploma di scuola secondaria di secondo grado.",
+      "Patente di guida di categoria B.",
+      "Inglese almeno livello B1 e conoscenze informatiche di base.",
+      "Requisiti generali del pubblico impiego e quelli specifici della polizia locale indicati nel bando."
+    ],
+    "prove": [
+      "Prova scritta (questionario a risposta multipla o domande aperte).",
+      "Prova orale sulle materie della scritta."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkEnte": "https://comune.santelpidioamare.fm.it/",
+    "fonte": "inPA e Comune di Sant'Elpidio a Mare",
+    "pubblicato": "2026-11-30",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfe3694d5e146e0b09732fbad3261c5",
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1bfe3694d5e146e0b09732fbad3261c5",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "slug": "comune-cordenons-3-istruttori-amministrativi-2026",
+    "titolo": "3 istruttori amministrativi al Comune di Cordenons",
+    "profilo": "Istruttore amministrativo (cat. C)",
+    "ente": "Comune di Cordenons",
+    "posti": 3,
+    "regioni": [
+      "Friuli-Venezia Giulia"
+    ],
+    "sede": "Cordenons (Pordenone)",
+    "titoloStudio": "Diploma",
+    "settore": "Amministrativo",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-05T23:59:00+01:00",
+    "scadenzaTesto": "5 dicembre 2026, ore 23:59",
+    "riassunto": "3 posti fissi in Friuli (lavori pubblici e servizi finanziari), per soli esami e con il diploma. Scade a giorni.",
+    "requisiti": [
+      "Diploma di scuola secondaria di secondo grado quinquennale.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Eventuale prova preselettiva con quesiti o test a risposta multipla (anche di logica e matematica).",
+      "Prova scritta.",
+      "Prova orale."
+    ],
+    "comeCandidarsi": [
+      "Domanda online sul portale inPA (accesso con SPID, CIE o CNS) o sulla piattaforma indicata nel bando.",
+      "Tieni pronti documento, codice fiscale e, se richiesto, un indirizzo PEC."
+    ],
+    "linkBando": "https://www.comune.cordenons.pn.it/it/iscrizione-concorso-n3-posti-istruttore-tecnico-catc-159279",
+    "linkEnte": "https://www.comune.cordenons.pn.it/",
+    "fonte": "inPA e Comune di Cordenons",
+    "pubblicato": "2026-11-05",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ceb622e4efa74624b3983f8d5bcf3f91",
+    "lastVerified": "2026-12-03"
   }
 ]
