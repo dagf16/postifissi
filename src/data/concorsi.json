@@ -2249,5 +2249,311 @@
     "fonte": "inPA e ASL 1 Abruzzo (deliberazione n. 3101 del 25/11/2026)",
     "pubblicato": "2026-12-07",
     "lastVerified": "2026-12-09"
+  },
+  {
+    "slug": "provincia-pavia-2-istruttori-amministrativi-2026",
+    "titolo": "2 istruttori amministrativi alla Provincia di Pavia",
+    "profilo": "Istruttore amministrativo – Area degli Istruttori",
+    "ente": "Provincia di Pavia",
+    "posti": 2,
+    "regioni": [
+      "Lombardia"
+    ],
+    "sede": "Pavia (uffici della Provincia)",
+    "titoloStudio": "Diploma",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato (36 ore)",
+    "scadenza": "2027-01-11T12:00:00+01:00",
+    "scadenzaTesto": "11 gennaio 2027, ore 12:00",
+    "riassunto": "2 posti fissi da impiegato amministrativo negli uffici della Provincia di Pavia. Basta il diploma di maturità. I posti saranno coperti solo se prima non arriva personale in mobilità da altri enti: in quel caso il concorso viene annullato.",
+    "requisiti": [
+      "Diploma di scuola superiore di secondo grado (maturità).",
+      "Conoscenza della lingua inglese e dell'informatica di base.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Preselezione con test (solo se le domande sono più di 100): passano i primi 100.",
+      "Prova scritta su enti locali, Province, procedimento amministrativo, lavoro pubblico e codice di comportamento: si passa con 21/30.",
+      "Prova orale sulle stesse materie, con inglese e informatica: si passa con 21/30."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online sul portale inPA (SPID, CIE o CNS), entro le 12:00 dell'11 gennaio 2027.",
+      "Tassa di concorso di 10,33 euro con PagoPA (causale «Tassa concorso n. 2 Istruttori amministrativi»): la ricevuta va allegata alla domanda.",
+      "Date e sede delle prove saranno pubblicate solo su inPA."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7780151a26134676bead211fe8bbe949",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7780151a26134676bead211fe8bbe949",
+    "linkEnte": "https://www.provincia.pv.it/it/news/concorso-pubblico-per-2-istruttori-amministrativi-aperte-le-candidature-su-inpa-fino-all-11-gennaio-2027",
+    "fonte": "inPA e Provincia di Pavia (determinazione n. 1616 del 9/12/2026)",
+    "pubblicato": "2026-12-10",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "asst-pavia-5-ostetriche-2026",
+    "titolo": "5 ostetriche negli ospedali dell'ASST di Pavia",
+    "profilo": "Ostetrica – Area dei professionisti della salute e dei funzionari",
+    "ente": "Azienda Socio Sanitaria Territoriale (ASST) di Pavia",
+    "posti": 5,
+    "regioni": [
+      "Lombardia"
+    ],
+    "sede": "Ospedali dell'ASST di Pavia (provincia di Pavia)",
+    "titoloStudio": "Laurea",
+    "settore": "Sanità",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-17T23:59:00+01:00",
+    "scadenzaTesto": "17 dicembre 2026, ore 23:59",
+    "riassunto": "5 posti fissi da ostetrica negli ospedali della provincia di Pavia. Serve la laurea in Ostetricia. Le prove partono dal 12 gennaio 2027.",
+    "requisiti": [
+      "Laurea in Ostetricia (o diploma universitario di ostetrica o titolo equipollente).",
+      "Iscrizione all'albo delle ostetriche (al più tardi alla firma del contratto).",
+      "Idoneità ai turni h24 e requisiti generali del pubblico impiego.",
+      "1 posto riservato a chi ha concluso il servizio civile universale."
+    ],
+    "prove": [
+      "Prova scritta (anche quesiti a risposta sintetica o multipla) su assistenza ostetrica, legislazione sanitaria, deontologia e igiene: fino a 40 punti, si passa con 28/40.",
+      "Prova orale sulle stesse materie, con informatica e una lingua a scelta tra inglese, francese e spagnolo: si passa con 21/30.",
+      "Più fino a 30 punti per titoli e curriculum.",
+      "Prove a partire dal 12 gennaio 2027: il calendario esce il 7 gennaio alle 19:00 su www.asst-pavia.it."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online su asst-pavia.iscrizioneconcorsi.it con SPID o CIE, entro le 23:59 del 17 dicembre 2026. Serve un indirizzo PEC.",
+      "Tassa di partecipazione di 25 euro con pagoPA (non rimborsabile)."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0e3d988c42614685a8193cdeb58287e1",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0e3d988c42614685a8193cdeb58287e1",
+    "linkEnte": "https://asst-pavia.iscrizioneconcorsi.it/",
+    "fonte": "inPA e ASST di Pavia (deliberazione n. 996 del 23/10/2026; G.U. n. 89 del 17/11/2026)",
+    "pubblicato": "2026-11-17",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "ast-macerata-4-psichiatri-2026",
+    "titolo": "4 medici psichiatri all'AST di Macerata",
+    "profilo": "Dirigente medico – Psichiatria",
+    "ente": "Azienda Sanitaria Territoriale (AST) di Macerata",
+    "posti": 4,
+    "regioni": [
+      "Marche"
+    ],
+    "sede": "Strutture dell'AST di Macerata",
+    "titoloStudio": "Laurea",
+    "settore": "Sanità",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-18T23:59:00+01:00",
+    "scadenzaTesto": "18 dicembre 2026, ore 23:59",
+    "riassunto": "4 posti fissi per medici psichiatri nella provincia di Macerata. Possono partecipare anche gli specializzandi dal secondo anno, in una graduatoria separata.",
+    "requisiti": [
+      "Laurea in Medicina e chirurgia e iscrizione all'Albo dei medici.",
+      "Specializzazione in Psichiatria o disciplina equipollente/affine (ammessi anche gli specializzandi dal secondo anno).",
+      "Nessun limite massimo di età."
+    ],
+    "prove": [
+      "Prova scritta su un caso clinico o sulla disciplina: si passa con 21/30.",
+      "Prova pratica su tecniche della disciplina: si passa con 21/30.",
+      "Prova orale con inglese e informatica: si passa con 14/20.",
+      "Più i punti per i titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online su astmacerata.selezionieconcorsi.it, entro le 23:59 del 18 dicembre 2026.",
+      "Contributo di 30 euro con bonifico alla Tesoreria dell'AST di Macerata: la ricevuta va allegata alla domanda."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e3d0089192d34bc596d9b4612e30b120",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e3d0089192d34bc596d9b4612e30b120",
+    "linkEnte": "https://www.astmc.marche.it/it/ast-comunica/concorsi/bando-di-concorso-pubblico-per-titoli-ed-esami-per-la-copertura-a-tempo-pieno-ed-indeterminato-di-n-4-posti-di-dirigente-medico-di-psichiatria-novembre-2026",
+    "fonte": "inPA e AST di Macerata (determina n. 587 del 17/11/2026)",
+    "pubblicato": "2026-11-18",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "comune-venezia-3-funzionari-tecnici-lavori-pubblici-2026",
+    "titolo": "3 funzionari tecnici per i lavori pubblici al Comune di Venezia",
+    "profilo": "Istruttore direttivo tecnico – ambito lavori pubblici (Area dei Funzionari e dell'Elevata Qualificazione)",
+    "ente": "Comune di Venezia",
+    "posti": 3,
+    "regioni": [
+      "Veneto"
+    ],
+    "sede": "Venezia",
+    "titoloStudio": "Laurea",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-17T12:00:00+01:00",
+    "scadenzaTesto": "17 dicembre 2026, ore 12:00",
+    "riassunto": "Il Comune di Venezia cerca 3 tecnici laureati (architetti, ingegneri civili o edili, urbanisti) per progettare e seguire opere pubbliche: strade, edifici, verde e piste ciclabili. Stipendio base di circa 26.300 euro l'anno più tredicesima.",
+    "requisiti": [
+      "Laurea in Architettura, Ingegneria civile, edile o per l'ambiente e il territorio, Pianificazione o Urbanistica (vanno bene anche le lauree triennali L-7, L-17, L-21, L-23 e le altre indicate nel bando).",
+      "Patente di guida B.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Eventuale preselezione con test (se le domande sono più di 200).",
+      "Prima prova scritta su pubblico impiego, enti locali, procedimento amministrativo, trasparenza e informatica: si passa con 21/30.",
+      "Seconda prova scritta su lavori pubblici, progettazione di opere stradali ed edilizie, beni culturali e appalti: si passa con 21/30.",
+      "Prova orale sulle materie degli scritti e altri temi tecnici: si passa con 21/30.",
+      "Più i punti per i titoli."
+    ],
+    "comeCandidarsi": [
+      "Domanda sul portale inPA entro le 12:00 del 17 dicembre 2026.",
+      "Contributo di 10 euro da pagare su inPA (sezione «Pagamenti»)."
+    ],
+    "linkBando": "https://www.comune.venezia.it/sites/comune.venezia.it/files/documenti/Personale/PG695161_signed_bando_08_2026_IDT_1_REV_SA.1.pdf",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=910fd3f2014141739ed90990f2b441ef",
+    "linkEnte": "https://www.comune.venezia.it/it/content/082026",
+    "fonte": "Comune di Venezia (bando PDF, determinazione n. 2498 del 16/11/2026) e inPA",
+    "pubblicato": "2026-11-26",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "unione-mugello-3-agenti-polizia-locale-2026",
+    "titolo": "3 agenti di polizia locale nell'Unione dei Comuni del Mugello",
+    "profilo": "Agente di polizia locale – Area degli Istruttori",
+    "ente": "Unione Montana dei Comuni del Mugello",
+    "posti": 3,
+    "regioni": [
+      "Toscana"
+    ],
+    "sede": "Mugello (provincia di Firenze): Barberino di Mugello, Borgo San Lorenzo, Dicomano, Firenzuola, Marradi, Palazzuolo sul Senio, Vicchio",
+    "titoloStudio": "Diploma",
+    "settore": "Enti locali",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2026-12-19T23:30:00+01:00",
+    "scadenzaTesto": "19 dicembre 2026, ore 23:30",
+    "riassunto": "3 posti fissi da vigile urbano nei comuni del Mugello, vicino a Firenze. Servono diploma e patente B, e non bisogna avere più di 45 anni. C'è anche una prova di corsa di 1.000 metri.",
+    "requisiti": [
+      "Diploma di scuola superiore di cinque anni.",
+      "Età tra 18 e 45 anni (compiuti alla scadenza del bando).",
+      "Patente B valida, non limitata al cambio automatico.",
+      "Disponibilità a portare e usare l'arma (non essere obiettori di coscienza) e idoneità fisica e psichica.",
+      "Requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prova scritta con quiz a risposta multipla (anche al computer o da remoto) su enti locali, codice della strada, pubblica sicurezza, diritto penale e sanzioni: si passa con 21/30.",
+      "Prova fisica: corsa di 1.000 metri entro 5'50\" (uomini) o 6'20\" (donne), con certificato medico sportivo non agonistico. Solo idoneo/non idoneo.",
+      "Prova orale sulle materie d'esame, con inglese e informatica: si passa con 21/30."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online sul portale inPA (SPID, CIE, CNS o eIDAS), entro le 23:30 del 19 dicembre 2026.",
+      "Contributo di 10,33 euro con PagoPA dal portale inPA (non rimborsabile)."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d741838e94464b0198fe2aa3a3a4a075",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d741838e94464b0198fe2aa3a3a4a075",
+    "linkEnte": "https://www.uc-mugello.fi.it/",
+    "fonte": "inPA e Unione Montana dei Comuni del Mugello (determinazione n. 441 del 16/11/2026)",
+    "pubblicato": "2026-11-19",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "universita-milano-2-funzionari-informatici-2026",
+    "titolo": "2 funzionari informatici all'Università degli Studi di Milano",
+    "profilo": "Funzionario – Settore tecnico-informatico (Direzione ICT)",
+    "ente": "Università degli Studi di Milano",
+    "posti": 2,
+    "regioni": [
+      "Lombardia"
+    ],
+    "sede": "Milano – Direzione ICT dell'Università",
+    "titoloStudio": "Laurea",
+    "settore": "Scuola e Università",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-18T12:00:00+01:00",
+    "scadenzaTesto": "18 dicembre 2026, ore 12:00",
+    "riassunto": "2 posti fissi nell'informatica dell'Università Statale di Milano: progetti software, basi dati, servizi digitali e sicurezza. Basta una laurea, anche triennale, in qualsiasi materia, ma le prove sono tecniche (SQL, Java, Python, Git).",
+    "requisiti": [
+      "Laurea triennale, magistrale o vecchio ordinamento (il bando non chiede una classe di laurea precisa).",
+      "Conoscenze richieste dal bando: basi dati e SQL, sviluppo web con Java e Python, Git, sicurezza informatica, Web Service e inglese.",
+      "Cittadinanza italiana, almeno 18 anni e requisiti generali del pubblico impiego."
+    ],
+    "prove": [
+      "Prima prova scritta al computer sulle competenze informatiche richieste: si passa con 21/30.",
+      "Seconda prova scritta teorico-pratica al computer (soluzione di problemi concreti): si passa con 21/30.",
+      "Prova orale sugli argomenti degli scritti e inglese: si passa con 21/30."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo sul portale inPA, entro le 12:00 del 18 dicembre 2026.",
+      "Contributo di 10 euro (non rimborsabile) con bollettino postale o bonifico all'Università, causale «Contributo per la partecipazione al concorso codice 22720»: la ricevuta va allegata alla domanda."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=393bb16922ea4726822f7395e8059bc9",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=393bb16922ea4726822f7395e8059bc9",
+    "linkEnte": "https://www.unimi.it/it/ateneo/lavora-con-noi/reclutamento-personale-tecnico-amministrativo/bandi-personale-tecnico/concorso-pubblico-assunzione-tempo-indeterminato-n-2-posti-afferente-allarea-dei-funzionari-settore",
+    "fonte": "inPA e Università degli Studi di Milano (bando codice 22720)",
+    "pubblicato": "2026-12-03",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "arpae-emilia-romagna-2-collaboratori-tecnici-meteo-2026",
+    "titolo": "2 tecnici per meteo e clima ad ARPAE Emilia-Romagna (Bologna)",
+    "profilo": "Collaboratore tecnico professionale – Area dei professionisti della salute e dei funzionari (CCNL Sanità)",
+    "ente": "ARPAE – Agenzia regionale per la prevenzione, l'ambiente e l'energia dell'Emilia-Romagna",
+    "posti": 2,
+    "regioni": [
+      "Emilia-Romagna"
+    ],
+    "sede": "Bologna – Struttura Idro Meteo Clima (la graduatoria può servire anche per altre sedi)",
+    "titoloStudio": "Laurea",
+    "settore": "Tecnico e IT",
+    "contratto": "Tempo indeterminato",
+    "scadenza": "2026-12-30T23:59:00+01:00",
+    "scadenzaTesto": "30 dicembre 2026, ore 23:59",
+    "riassunto": "2 posti fissi nel servizio meteo e clima dell'agenzia ambientale dell'Emilia-Romagna, a Bologna: previsioni, qualità dell'aria, idrologia e modelli di machine learning in Python. Serve una laurea scientifica, informatica o di ingegneria.",
+    "requisiti": [
+      "Laurea in una di queste classi (o magistrale/vecchio ordinamento corrispondente): Geografia (L-6), Navigazione (L-28), Fisica (L-30), Informatica (L-31), Scienze ambientali (L-32), Geologia (L-34), Matematica (L-35), Statistica (L-41), Ingegneria civile e ambientale (L-7), dell'informazione (L-8) o industriale (L-9).",
+      "Requisiti generali del pubblico impiego.",
+      "1 posto riservato a chi ha concluso il servizio civile universale o nazionale."
+    ],
+    "prove": [
+      "Eventuale preselezione con test (passano 100 candidati).",
+      "Prova scritta con domande a risposta sintetica su dati meteo e ambientali, machine learning e Python: si passa con 21/30.",
+      "Prova orale sulle stesse materie, ingegneria del software e compiti di ARPAE: si passa con 21/30.",
+      "Le prime informazioni escono dal 22 gennaio 2027; la prova è prevista indicativamente da metà febbraio 2027."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online sul portale inPA (SPID, CIE o CNS), entro le 23:59 del 30 dicembre 2026."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3d2c498cd4be449b9055b238ad316cdc",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3d2c498cd4be449b9055b238ad316cdc",
+    "linkEnte": "https://www.arpae.it/it/bandi-di-concorso/concorsi-pubblici",
+    "fonte": "inPA e ARPAE Emilia-Romagna (determinazione n. 894/2026)",
+    "pubblicato": "2026-11-30",
+    "lastVerified": "2026-12-11"
+  },
+  {
+    "slug": "casa-riposo-legnago-9-oss-2026",
+    "titolo": "9 operatori socio sanitari (OSS) alla Casa di Riposo di Legnago (Verona)",
+    "profilo": "Operatore socio sanitario esperto – Area degli Operatori Esperti (CCNL Funzioni locali)",
+    "ente": "Casa di Riposo di Legnago",
+    "posti": 9,
+    "regioni": [
+      "Veneto"
+    ],
+    "sede": "Legnago (Verona)",
+    "titoloStudio": "Licenza media",
+    "settore": "Sanità",
+    "contratto": "Tempo pieno e indeterminato",
+    "scadenza": "2027-01-02T23:59:00+01:00",
+    "scadenzaTesto": "2 gennaio 2027, ore 23:59",
+    "riassunto": "9 posti fissi da OSS in una casa di riposo pubblica in provincia di Verona. Servono la licenza media e l'attestato di OSS. Stipendio base di circa 21.900 euro l'anno più tredicesima.",
+    "requisiti": [
+      "Licenza media.",
+      "Attestato di qualifica di Operatore socio sanitario (corso annuale riconosciuto) o titolo equipollente secondo le norme della Regione Veneto.",
+      "Almeno 18 anni e requisiti generali del pubblico impiego.",
+      "3 posti riservati prima di tutto ai volontari delle Forze Armate e 1 a chi ha concluso il servizio civile universale."
+    ],
+    "prove": [
+      "Eventuale preselezione con test a risposta multipla (se gli iscritti sono 50 o più).",
+      "Prova scritta (quiz o domande aperte) su assistenza alla persona, igiene, pronto soccorso, anziani, sicurezza sul lavoro e norme sulle IPAB: si passa con 21/30.",
+      "Prova orale sulle stesse materie, con inglese e informatica.",
+      "Date e sede saranno pubblicate su inPA e sul sito dell'ente."
+    ],
+    "comeCandidarsi": [
+      "Domanda solo online sul portale inPA (SPID, CIE, CNS o eIDAS), entro le 23:59 del 2 gennaio 2027.",
+      "Tassa di concorso di 10 euro con PagoPA dal sito www.casariposolegnago.it (causale «pagamento tassa concorso OSS 2026»): la ricevuta va allegata alla domanda."
+    ],
+    "linkBando": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b980a5f65bce402ca675d29358fee721",
+    "linkInpa": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b980a5f65bce402ca675d29358fee721",
+    "linkEnte": "https://casariposolegnago.it/",
+    "fonte": "inPA e Casa di Riposo di Legnago (determinazione n. 291 del 30/11/2026)",
+    "pubblicato": "2026-12-02",
+    "lastVerified": "2026-12-11"
   }
 ]
